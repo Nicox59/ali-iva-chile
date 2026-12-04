@@ -1,0 +1,24 @@
+.ali-iva-chile-estimate {
+  all: initial;
+  display: table;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin-block: 4px 2px;
+  padding: 2px 6px;
+  border: 1px solid #bfded2;
+  border-radius: 5px;
+  background: #edf8f1;
+  color: #115343;
+  font: 650 12px/1.35 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: normal;
+  text-align: start;
+}
+
+@media (forced-colors: active) {
+  .ali-iva-chile-estimate {
+    border-color: CanvasText;
+    background: Canvas;
+    color: CanvasText;
+  }
+}
