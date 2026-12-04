@@ -6,14 +6,14 @@ Extensión para Chrome, Brave y Microsoft Edge que muestra el precio del artícu
 
 ## Instalación
 
-1. Descarga `ali-iva-chile-v0.1.0.zip` desde la [versión 0.1.0](https://github.com/Nicox59/ali-iva-chile/releases/tag/v0.1.0) y descomprímelo. Si tienes el repositorio clonado, puedes usar directamente su carpeta `extension`.
+1. Descarga `ali-iva-chile-v0.1.1.zip` desde la [última versión](https://github.com/Nicox59/ali-iva-chile/releases/latest) y descomprímelo. Si tienes el repositorio clonado, puedes usar directamente su carpeta `extension`.
 2. Escribe `chrome://extensions` en Chrome, `brave://extensions` en Brave o `edge://extensions` en Edge.
 3. Activa **Modo de desarrollador**, pulsa **Cargar descomprimida** y selecciona la carpeta que contiene `manifest.json`.
 4. Abre o recarga AliExpress. Para ver valores en pesos chilenos, elige **Chile** como destino y **CLP** como moneda en AliExpress.
 
 ## Qué calcula
 
-- Aplica el factor **1,19** al precio de los artículos reconocidos en la portada, los resultados y las fichas. Trabaja en CLP y USD y conserva la moneda de origen.
+- Aplica el factor **1,19** al precio de los artículos reconocidos en la portada, las recomendaciones de **Seguro que te gusta**, los resultados y las fichas. Trabaja en CLP y USD y conserva la moneda de origen.
 - Actualiza la estimación cuando cambia el precio de una variante o aparecen nuevas tarjetas. Omite los precios donde detecta un aviso de IVA incluido.
 - Calcula sobre el precio visible, incluidos descuentos que AliExpress ya refleje en ese precio. El envío, los cupones del pedido y otros cargos se determinan al pagar. Por ejemplo, una oferta para nuevos compradores solo sirve si tu cuenta cumple sus condiciones.
 - El [SII indica que AliExpress aplica el IVA al comprar los bienes cubiertos por el régimen de ventas remotas](https://www.sii.cl/noticias/2025/021025noti02smn.htm). Confirma siempre el importe en el resumen del pedido, especialmente cuando hay envío pagado o el producto supera el límite del régimen.

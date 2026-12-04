@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "IVA Chile para AliExpress",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Muestra cuánto quedaría el precio de AliExpress al sumar el 19 % de IVA en Chile.",
   "icons": {
     "16": "icons/iva-16.png",

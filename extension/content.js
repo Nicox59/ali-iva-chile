@@ -4,16 +4,18 @@
   const { estimatePrice } = globalThis.aliIvaChile;
   const badgeClass = 'ali-iva-chile-estimate';
   const badgeSelector = '.' + badgeClass;
+  // The home feed uses short class names for the same price groups used in search.
+  const recommendationBlock = '.card-out-wrapper :is(.H5Zp5, ._23lt5)';
   const listingPrice = [
     '[class*="--price-sale--"]', '[class*="--priceSale--"]', '[class*="--salePrice--"]',
-    '[class*="_2024-price--minPrice--"]', '.card-out-wrapper .H5Zp5 > ._12hIe'
+    '[class*="_2024-price--minPrice--"]', recommendationBlock + ' > :is(._12hIe, ._3Mpbo)'
   ].join(', ');
   const detailPrice = '[class*="price-default--current--"], [class*="price--current--"]';
   const priceSelector = [listingPrice, detailPrice].join(', ');
   const detailBlock = '[class*="price-default--wrap--"], [class*="price--wrap--"]';
   const listingBlock = [
     '[class*="--price--"]', '[class*="--priceWrap--"]', '[class*="card--itemPrice--"]',
-    '[class*="_2024-price--priceContainer--"]', '.card-out-wrapper .H5Zp5'
+    '[class*="_2024-price--priceContainer--"]', recommendationBlock
   ].join(', ');
   const cardSelector = 'a[href*="/item/"], [data-product-ids][role="link"], [class*="card--item--"], .card-out-wrapper';
   const regionSelector = '[class*="ship-to--menuItem--"]';
